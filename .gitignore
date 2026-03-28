@@ -1,0 +1,6 @@
+*.pyc
+__pycache__/
+data.json
+npcs.json
+items.json
+.env
