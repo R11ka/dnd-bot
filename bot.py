@@ -327,7 +327,7 @@ def cmd_create(msg):
     uid = msg.from_user.id
     creation_state[uid] = {"step": "race", "chat_id": msg.chat.id}
     markup = types.InlineKeyboardMarkup(row_width=2)
-    buttons = [types.InlineKeyboardButton(r, callback_data=f"race_{r}") for r in RACES]
+    buttons = [types.InlineKeyboardButton(r, callback_data=f"race_{r}") for r in DEFAULT_RACES]
     markup.add(*buttons)
     bot.send_message(msg.chat.id, "🧬 <b>Выбери расу своего персонажа:</b>", reply_markup=markup, parse_mode="HTML")
 
